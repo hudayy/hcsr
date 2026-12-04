@@ -74,7 +74,7 @@ The other 15 are in [`model/hcsr-model.json`](model/hcsr-model.json). The weight
 ## Use it
 
 ```sh
-npm install https://github.com/hudayy/hcsr/archive/refs/tags/v1.0.0.tar.gz
+npm install https://github.com/hudayy/hcsr/archive/refs/tags/v1.0.1.tar.gz
 ```
 
 Node 18 or newer. ES modules.
@@ -154,4 +154,4 @@ Training on `data/season3.json` reproduces `model/hcsr-model.json` byte for byte
 
 ## License
 
-[MIT](LICENSE).
+[MIT](LICENSE), © 2026 Huday Systems LLC.
