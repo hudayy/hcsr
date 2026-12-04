@@ -1,0 +1,23 @@
+{
+  "name": "hcsr",
+  "version": "1.0.0",
+  "description": "HCSR: how many goals a game a Rocket League player adds to their team's goal difference. Stat model, results-based ridge rating, replay feature extraction, and the data it was built on.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Midwest Collegiate Rocket League",
+  "homepage": "https://github.com/hudayy/hcsr#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/hudayy/hcsr.git" },
+  "keywords": ["rocket-league", "esports", "rating", "ridge-regression", "plus-minus", "replay"],
+  "exports": {
+    ".": "./src/index.js",
+    "./replay": "./src/replay/index.js",
+    "./model/hcsr-model.json": "./model/hcsr-model.json"
+  },
+  "files": ["src", "model", "data", "scripts", "examples", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node test/test.mjs",
+    "train": "node scripts/train.mjs data/season3.json",
+    "rate": "node examples/rate-season.mjs data/season4.json"
+  }
+}
